@@ -65,7 +65,7 @@ st.markdown(
 # --- FUNGSI BANTU ---
 def normalize_key(key: str) -> str:
     """Ubah nama variabel agar aman untuk Jinja2 (spasi -> underscore)."""
-    return re.sub(r"\s+", "_", key.strip())
+    return re.sub(r"\s+", "_", key.strip().lower())
 
 
 def iter_all_paragraphs(doc: Document):
